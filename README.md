@@ -24,16 +24,16 @@ Integrantes (Grupo 4):
 OBSERVACION IMPORTANTE
 Usuarios ya cargados:
 jjohnson@gmail.com
-est0
+Contraseña: est0
 pfinnochio@ayed.com
-est1
+Contraseña:est1
 marymaryland@yahoo.com
-est2
+Contraseña:est2
 elvisayomastercard@hotmail.com
-est3
+Contraseña:est3
 ivanchernov@outlook.com
-est4
+Contraseña:est4
 seguenzia@ayed.com
-adm0
+Contraseña:adm0
 solovey@ayed.com
-mod0
+Contraseña:mod0
